@@ -1,2 +1,1 @@
-## =============================================================================
-Project is maintained by [Hung Tuan Nguyen]() Hosted on Github of ICIP group.
+Maintained by [Hung Tuan Nguyen](https://github.com/ntuanhung) Hosted on Github of ICIP group.
