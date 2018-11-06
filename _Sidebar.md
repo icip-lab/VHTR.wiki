@@ -1,21 +1,20 @@
 # Navigator
+**[Home](https://github.com/icip-lab/VHTR/wiki)**
 
-**[Home]()**
+**[Introduction](https://github.com/icip-lab/VHTR/wiki/Introduction)**
 
-**[Introduction]()**
+**[Databases](https://github.com/icip-lab/VHTR/wiki/Databases)**
 
-**[Databases]()**
+**[Segmentation](https://github.com/icip-lab/VHTR/wiki/Segmentation)**
 
-**[Segmentation]()**
+**[Delayed strokes](https://github.com/icip-lab/VHTR/wiki/Delayed-strokes)**
 
-**[Delayed strokes]()**
+**[Recognition](https://github.com/icip-lab/VHTR/wiki/Recognition)**
 
-**[Recognition]()**
+**[Synthesis](https://github.com/icip-lab/VHTR/wiki/Synthesis)**
 
-**[Synthesis]()**
+**[Language model](https://github.com/icip-lab/VHTR/wiki/Language-model)**
 
-**[Language model]()**
+**[Results](https://github.com/icip-lab/VHTR/wiki/Results)**
 
-**[Results]()**
-
-**[References]()**
+**[References](https://github.com/icip-lab/VHTR/wiki/References)**
