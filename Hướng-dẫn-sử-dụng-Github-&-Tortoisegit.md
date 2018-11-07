@@ -1,4 +1,4 @@
-# Mô tả về branch (nhánh)
+# 1. Mô tả về branch (nhánh)
 https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell
 
 Mô hình hoạt động của git, mỗi phiên bản của project được xem như 1 node (màu xám). Hình 11 (Figure 11. A branch and its commit history).
@@ -10,7 +10,7 @@ Nếu chỉ dùng master branch, mỗi khi một node mới được cập nhậ
 
 Trường hợp nhiều người cùng phát triển phần mềm, có thể xây dựng các branch nhỏ từ master branch. Ví dụ testing branch trong hình 17 (Figure 17. Divergent history).
 
-Thực hành --> Tạo dev branch (an-dev / nhi-dev) trên github để phát triển riêng mà không tạo xung đột.
+Thực hành --> Tạo dev branch (an-dev / nhi-dev) trên github để phát triển riêng mà không tạo xung đột. (xem hướng dẫn ở phần 2)
 
 Ví dụ: xây dựng sub-branch như trong hình 23 (Figure 23. Work continues on iss53).
 
@@ -19,7 +19,7 @@ Sau khi hoàn tất một function/một task trong sub-branch, có thể cập 
 Do đó, trong project này, mỗi một task sẽ tạo một sub-branch (task1a-dev), sau khi hoàn thành một task, anh sẽ merge sub-branch vào master branch. 
 Chú ý: không thực hiện commit/push vào master branch.
 
-# Các lệnh cơ bản của tortoisegit
+# 2. Các lệnh cơ bản của tortoisegit
 - chọn branch trên github: nhấn vào tab code, ngay trên danh sách file, có nút branch, nhấn chọn branch. (để chuyển đến các branch khác nhau)
 
 - tạo branch: mỗi branch được tạo mới sẽ cần một branch làm cơ sở (base branch).
