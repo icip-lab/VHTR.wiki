@@ -23,7 +23,7 @@ Chú ý: không thực hiện commit/push vào master branch.
 - chọn branch trên github: nhấn vào tab code, ngay trên danh sách file, có nút branch, nhấn chọn branch. (để chuyển đến các branch khác nhau)
 
 - tạo branch: mỗi branch được tạo mới sẽ cần một branch làm cơ sở (base branch).
-Ví dụ: để tạo an-dev branch từ master branch, chọn branch là master branch (base branch)
+Ví dụ: để tạo an-dev branch từ **master branch**, chọn branch là **master branch** (base branch)
 nhấn nút branch lần nữa, nhập tên branch cần tạo "an-dev" vào ô create branch ngay trên cùng.
 
 - clone git (download) : trong một folder bất kì, nhấn chuột phải, chọn "git clone" --> nhập URL là link đến project trên github [https://github.com/icip-lab/VHTR]
